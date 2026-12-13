@@ -1,0 +1,2 @@
+﻿Kaynak,Yazarlar,Yıl,Yayın Yeri,Durum,Önem,Etiketler,İlgili Makale,Bağlantı,Ana Fikir
+Örnek: Attention Is All You Need,Vaswani ve diğ.,2017,NeurIPS,Okundu,Temel Kaynak,Yöntem,Örnek: Türkçe Haber Metinleri için Özetleme Modeli,https://arxiv.org/abs/1706.03762,Yinelemeli ağlar yerine yalnızca dikkat mekanizmasına dayanan Transformer mimarisi.
